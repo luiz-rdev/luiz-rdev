@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hello! I'm Luiz Rogério
 
-<!--
-**luiz-rdev/luiz-rdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Technical Support professional with a focus on network infrastructure and customer service at a regional ISP (Internet Service Provider). My daily responsibilities include network monitoring, troubleshooting, and providing direct support to end users.
 
-Here are some ideas to get you started:
+🎓 I'm currently studying Information Systems (1st semester) and starting my journey in programming and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# 💻 What I'm doing now:
+- Monitoring and supporting provider-level networks
+- Studying logic, Python and fundamentals of programming
+- Exploring Git, GitHub and project versioning
+
+---
+
+# 🚀 Goals:
+- Build and share personal projects during my degree
+- Learn Python, networking automation and basic web development
+- Contribute to open-source projects in the future
+
+---
+
+# 📫 How to reach me:
+[LinkedIn](www.linkedin.com/in/luiz-rogério-6790232ab)  
+Email: luizrogerioneto12@gmail.com
